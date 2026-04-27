@@ -2,20 +2,21 @@ import gemini_client
 import json
 
 PROMPT_TEMPLATE = """
-    Contexto del video:
+    Video context:
     "{user_context}"
 
-    Tarea:
-        - Genera contenido para un short de YouTube.
+    Task:
+        - Generate content for a YouTube short.
 
-    Requisitos:
-        - Crea un título atractivo
-        - Crea una descripción optimizada para SEO
-        - Crea un guion continuo (sin marcas de tiempo, sin anotaciones, sin interrupciones)
-        - El tono debe ser viral y dinámico
+    Requirements:
+        - Create an engaging title
+        - Create an SEO-optimized description
+        - Create a continuous script (no timestamps, no annotations, no interruptions)
+        - The tone should be viral and dynamic
+        - use the same language as the video context.
 
-    Formato de salida (OBLIGATORIO):
-        - Devuelve SOLO un JSON válido con esta estructura exacta:
+    Output format (MANDATORY):
+        - Return ONLY a valid JSON with this exact structure:
         {
             "title": "string",
             "description": "string",
